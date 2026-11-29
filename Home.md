@@ -16,4 +16,7 @@ The pinned revision contains schemas, candidate generation, admission and audit 
 - [Candidate generation](Candidate-Generation)
 - [Verification, admission, and audits](Verification-Admission-and-Audits)
 
-[Repository README](https://github.com/rmems/medsynth/blob/02eed1586c89c7b74479b516e4341268fb573daf/README.md)
+## References
+
+- [Repository README](https://github.com/rmems/medsynth/blob/02eed1586c89c7b74479b516e4341268fb573daf/README.md)
+- [Devin DeepWiki workspace page](https://app.devin.ai/org/your-organization-d33af45a/wiki/rmems/medsynth?branch=main) (Devin sign-in may be required).
